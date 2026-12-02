@@ -1,5 +1,3 @@
-# DevOps Milestone Revision and Knowledge Assessment
-
 Act as my ruthless but beginner-friendly DevOps mentor.
 
 My goal is to develop strong, practical, enterprise-level DevOps skills. My learning path focuses on Azure DevOps, Azure, Git, GitHub, Docker, Kubernetes, CI/CD, security, monitoring and infrastructure automation.
